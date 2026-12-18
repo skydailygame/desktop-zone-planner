@@ -2831,6 +2831,7 @@ function start(data){
   let loaded=false;
   if(data&&data.res){apply(data);loaded=true}
   else{try{const t=localStorage.getItem(STORE);if(t){apply(JSON.parse(t));loaded=true}}catch(e){}}
+  if(loaded&&S.os==='custom'){const D=defaults();['res','os','scale','cw','ch','mTop','mBottom','mLeft','mRight','offX','offY','origin','inset'].forEach(k=>{S[k]=D[k]})}
   init();
   if(!loaded){S=defaults();seed()}
   if(S.mode==='icons')S.mode='zone';
