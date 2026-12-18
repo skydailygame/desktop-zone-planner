@@ -1,11 +1,14 @@
 # 桌面區塊規劃器 Desktop Zone Planner
 
+繁體中文 | [English](README.en.md)
+
 把桌面分成一塊一塊的區塊，讓你的資料夾剛好放得進去。
 在網頁上畫好區塊、選好樣式，下載成桌布圖片，設成桌面背景就完成了。
 
 區塊會吸附到桌面圖示的格線上，所以資料夾拖進去會剛好對準，不會壓到框線。
 
-> 網站：(https://desktop-zone-planner.skydailygame.workers.dev/)
+> 網站：（部署後把網址貼在這裡）
+
 ---
 
 ## 功能
