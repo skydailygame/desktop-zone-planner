@@ -7,7 +7,7 @@ Draw the zones in your browser, pick a style, download the result as a wallpaper
 
 Zones snap to the desktop icon grid, so folders you drag into a zone line up perfectly and never touch the border.
 
-> Live site: (https://desktop-zone-planner.skydailygame.workers.dev/)
+> Live site: https://desktop-zone-planner.skydailygame.workers.dev/
 
 ---
 
