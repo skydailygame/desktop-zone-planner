@@ -7,7 +7,7 @@
 
 區塊會吸附到桌面圖示的格線上，所以資料夾拖進去會剛好對準，不會壓到框線。
 
-> 網站：（部署後把網址貼在這裡）
+> 網站：https://desktop-zone-planner.skydailygame.workers.dev/
 
 ---
 
